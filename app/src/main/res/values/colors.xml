@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="evo_bg">#050A14</color>
+    <color name="evo_card">#101A2D</color>
+    <color name="evo_cyan">#22D3EE</color>
+    <color name="evo_icon_bg">#F7FBFF</color>
+</resources>

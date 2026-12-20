@@ -1,0 +1,52 @@
+================================================================================
+APLICATIVO ANDROID NATIVO — EVO4.0 AUTOMACAO (.APK SEM AVISO "NAO SEGURO")
+================================================================================
+
+RECURSOS DO APLICATIVO
+--------------------------------------------------------------------------------
+- Tela cheia real em tema escuro (#050A14): ZERO barra de endereco, ZERO tarja
+  branca e ZERO aviso "Nao seguro" em conexoes HTTP locais (192.168.x.x).
+- Icone oficial da EVO4.0 Automacao em todas as resolucoes Android (incluindo
+  icone adaptativo Android 8+ e icone redondo).
+- Modo Universal para clientes: na 1a abertura, o tecnico ou cliente pode clicar
+  em "BUSCAR CENTRAL NA REDE WI-FI" (localiza a Placa Mae automaticamente em ~3s)
+  ou digitar o IP (ex.: 192.168.1.68). O IP fica salvo permanentemente.
+- Opcional (APK dedicado com IP fixo): antes de compilar, voce pode editar a
+  linha DEFAULT_SERVER_URL em:
+    app/src/main/java/br/com/evo40/central/MainActivity.java
+  Exemplo:
+    private static final String DEFAULT_SERVER_URL = "http://192.168.1.68";
+- Troca de IP facil: pressione o botao Voltar do Android dentro do painel para
+  abrir o menu discreto (Recarregar / Alterar IP da Central / Sair).
+- Suporte completo a Web OTA (.bin), Importar/Exportar JSON e animacoes 3D.
+
+================================================================================
+OPCAO 1: GERAR O .APK NA NUVEM EM 2 MINUTOS (SEM INSTALAR NADA NO PC!)
+================================================================================
+1. Crie uma conta gratuita em https://github.com (se ainda nao tiver).
+2. Clique em "+" -> "New repository", de o nome "evo40-app", marque "Private"
+   e clique em "Create repository".
+3. Clique em "uploading an existing file" (ou use GitHub Desktop) e envie TODOS
+   os arquivos e pastas que estao DENTRO da pasta EVO40_Automacao_Android
+   (incluindo a pasta oculta .github/workflows/build-apk.yml!).
+4. Clique na aba "Actions" no topo do repositorio no GitHub.
+5. Aguarde ~2 minutos ate ficar verde (Compilar APK EVO4.0 Automacao).
+6. Clique na execucao concluida e baixe "EVO40_Automacao_APK" em Artifacts.
+7. Extraia o arquivo "EVO40_Automacao.apk" e envie direto pelo WhatsApp!
+
+================================================================================
+OPCAO 2: GERAR O .APK NO WINDOWS COM ANDROID STUDIO
+================================================================================
+1. Instale o Android Studio gratuito (https://developer.android.com/studio).
+2. Extraia a pasta EVO40_Automacao_Android deste ZIP.
+3. No Android Studio, clique em "Open" e selecione a pasta EVO40_Automacao_Android.
+4. Aguarde a sincronizacao inicial do Gradle terminar.
+5. No menu superior: Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+6. Ao terminar, clique em "locate" no aviso do canto inferior direito (ou abra
+   app/build/outputs/apk/debug/app-debug.apk), renomeie para EVO40_Automacao.apk
+   e envie pelo WhatsApp aos clientes.
+
+INSTALACAO NO CELULAR DO CLIENTE:
+- Ao tocar no arquivo EVO40_Automacao.apk recebido no WhatsApp, o Android pede
+  uma unica vez para permitir "Instalar apps desconhecidos" -> clique em Permitir
+  e depois em Instalar. Pronto!
